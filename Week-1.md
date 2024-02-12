@@ -15,7 +15,6 @@
 *
 *
 
-
 ### Definition of done
 *  Je hebt een squad page ontworpen en gemaakt met Node en de WHOIS API
 *  Je squad page is online gepubliceerd
@@ -26,6 +25,10 @@
 
 ### Teamcanvas
 <img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/5fc72b20-9df3-400e-bf90-ff9a8f545ef2" width="600px">
+
+## Ontwerpen
+### Orientatieschetsen met geografische sortatie
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/79c68586-1862-427d-adbf-f6ed6dbc4d56" width="300px"> 
 
 # Disdag 13 januari
 
