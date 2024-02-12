@@ -7,13 +7,13 @@
 * alfabetisch
 * chronologisch
 * geographisch
-* 
+* nummeriek
 
 **Ambigue:**
 * ondrrwerp
-*
-*
-*
+* taak
+* doelgroep
+* metafoor
 
 ### Definition of done
 *  Je hebt een squad page ontworpen en gemaakt met Node en de WHOIS API
