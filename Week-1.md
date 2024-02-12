@@ -41,6 +41,14 @@
 <img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/13523f74-a4dd-4d79-82eb-82a2fb12f3ac" width="300px">
 <img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/b530d88d-2c36-404d-ad2d-ced739cd3f85" width="300px">
 
+Ik kreeg als eerst een idee voor de sorteerbuttons. De buttons zijn rond en en hebben alleen een icoontje. Als erop geklikt / gehovert wordt, wordt de button groter en je krijgt ook de tekst erbij te zien. 
+
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/d8ee517b-6724-44ed-8a54-7205ed09e57d" width="500px">
+
+Ik heb het idee van de buttons uitgewerkt tot een een responsive design.
+
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/afa36907-d4b1-48d1-9e36-49af1d91625c" height="400px"> 
+
 
 # Disdag 13 januari
 
