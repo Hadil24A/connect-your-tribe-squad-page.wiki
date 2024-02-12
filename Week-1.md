@@ -1,5 +1,21 @@
 # Maandag 12 januari
 ## Analyseren
+### Aantekeningen
+#### Ontwerpen met veel data
+**Organisatiesystemen**
+**Exact:**
+* alfabetisch
+* chronologisch
+*
+* 
+
+**Ambigue:**
+* ondrrwerp
+*
+*
+*
+
+
 ### Definition of done
 *  Je hebt een squad page ontworpen en gemaakt met Node en de WHOIS API
 *  Je squad page is online gepubliceerd
@@ -7,6 +23,9 @@
 *  Je hebt comments in je Node-code waarmee de code is uitgelegd
 *  Je hebt comments in de EJS bestanden waarmee een loop of andere Control Flow is uitgelegd
 *  Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
+
+### Teamcanvas
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/5fc72b20-9df3-400e-bf90-ff9a8f545ef2" width="600px">
 
 # Disdag 13 januari
 
