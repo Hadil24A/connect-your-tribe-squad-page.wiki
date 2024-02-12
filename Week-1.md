@@ -6,7 +6,7 @@
 **Exact:**
 * alfabetisch
 * chronologisch
-*
+* geographisch
 * 
 
 **Ambigue:**
