@@ -30,6 +30,11 @@
 ### Orientatieschetsen met geografische sortatie
 <img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/79c68586-1862-427d-adbf-f6ed6dbc4d56" width="300px"> 
 
+### Inspiratie
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/13523f74-a4dd-4d79-82eb-82a2fb12f3ac" width="300px">
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/b530d88d-2c36-404d-ad2d-ced739cd3f85" width="300px">
+
+
 # Disdag 13 januari
 
 # Woensdag 14 januari
