@@ -15,6 +15,12 @@
 * doelgroep
 * metafoor
 
+**Organisatiesystemen voor (veel) data*
+* **Exact schemes** are best for known-item **searching**, when users know precisely what they are are looking for.
+* **Ambiguous schemes** are best for **browsing** and associative learning, when users have a vaguely defined information need. Whenever possible, use both types of schemes.
+
+***
+
 ### Definition of done
 *  Je hebt een squad page ontworpen en gemaakt met Node en de WHOIS API
 *  Je squad page is online gepubliceerd
