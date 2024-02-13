@@ -55,11 +55,19 @@ Ik heb het idee van de buttons uitgewerkt tot een een responsive design.
 ### Colour palette
 <img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/ea960f18-7901-4d9d-9b96-39d4a11b5080" width="400px"> 
 
+# Disdag 13 januari
+## Ontwerpen
 ### Fonts
 <img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/bdbc3e79-fefd-4e1a-85df-40ce2c437872"> 
 
+## Bouwen
+Ik ben begonnen met de HTML. Ik heb buttons voor de menu gemaakt. (Kan eigenlijk op de volgende pagina.) Ook heb ik `div`jes gemaakt voor de files.
 
-# Disdag 13 januari
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/6859732f-8299-4638-9ea4-a1ad6de59756" width="400px">
+
+Voor de styling heb ik de buttons een achtergrond gegeven en display: flex toegepast. Vervolgens heb ik de files met position fixed aan de onderkant van de pagina vast gemaakt en de headings erboven.
+
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/2346fe9d-b6a2-4e3a-bf45-b8e5bf5cb695" width="400px">
 
 # Woensdag 14 januari
 
