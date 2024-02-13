@@ -56,6 +56,7 @@ Ik heb het idee van de buttons uitgewerkt tot een een responsive design.
 <img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/ea960f18-7901-4d9d-9b96-39d4a11b5080" width="400px"> 
 
 ### Fonts
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/bdbc3e79-fefd-4e1a-85df-40ce2c437872"> 
 
 
 # Disdag 13 januari
