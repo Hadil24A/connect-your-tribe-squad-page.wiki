@@ -52,6 +52,11 @@ Ik heb het idee van de buttons uitgewerkt tot een een responsive design.
 ### Breakdownschets
 <img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/ae827943-8e16-42f9-9c91-06e4d55d17cf" height="400px"> 
 
+### Colour palette
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/ea960f18-7901-4d9d-9b96-39d4a11b5080" width="400px"> 
+
+### Fonts
+
 
 # Disdag 13 januari
 
