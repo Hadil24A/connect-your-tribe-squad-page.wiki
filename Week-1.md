@@ -67,7 +67,7 @@ Ik ben begonnen met de HTML. Ik heb buttons voor de menu gemaakt. (Kan eigenlijk
 
 Voor de styling heb ik de buttons een achtergrond gegeven en display: flex toegepast. Vervolgens heb ik de files met position fixed aan de onderkant van de pagina vast gemaakt en de headings erboven.
 
-<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/2346fe9d-b6a2-4e3a-bf45-b8e5bf5cb695" width="400px">
+![chrome_eLcFrP51hP](https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/93692559-2e0e-437d-b34a-6eae717addbb)
 
 # Woensdag 14 januari
 
