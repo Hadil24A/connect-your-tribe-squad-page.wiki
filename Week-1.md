@@ -60,7 +60,9 @@ Ik heb het idee van de buttons uitgewerkt tot een een responsive design.
 ### Fonts
 <img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/bdbc3e79-fefd-4e1a-85df-40ce2c437872"> 
 
-## Bouwen
+## Bouwen en testen
+[Commit 1 ](https://github.com/Hadil24A/connect-your-tribe-squad-page/commit/f8b5227ecd9963fc3f970fb61317ea33ef5df17b)
+
 Ik ben begonnen met de HTML. Ik heb buttons voor de menu gemaakt. (Kan eigenlijk op de volgende pagina.) Ook heb ik `div`jes gemaakt voor de files.
 
 <img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/6859732f-8299-4638-9ea4-a1ad6de59756" width="400px">
@@ -70,7 +72,43 @@ Voor de styling heb ik de buttons een achtergrond gegeven en display: flex toege
 ![chrome_eLcFrP51hP](https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/93692559-2e0e-437d-b34a-6eae717addbb)
 
 # Woensdag 14 januari
+## Analyseren
+
+**Filteren**
+* Een deel laten zien
+* Een sub-set
+
+**Sorteren**
+* Iets in een volgorde zetten
+* Ordenen
+
+> Filteren op squad, naam (die de letters bevatten), bio (met daarin het woord). 
+
+## Bouwen en testen
+[Commit 2](https://github.com/Hadil24A/connect-your-tribe-squad-page/commit/d951c9808103d01a7af18add813cbd5e94f5825f)
+
+Ik heb een button gemaakt die je terugbrengt naar de ladingspagina. Ik heb de files aangepast en gelinkt naar een nieuwe ejs.
+
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/19c103e8-6bc2-4f72-8099-e1de860616f3" width="500px">
+
+Ook heb ik een breakpoint toegevoegd en de data uit de whois database in de ejs gelinkt.
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/f544f5d7-4c0f-4e53-b7fd-7e331930de73">
+
+[Commit 3](https://github.com/Hadil24A/connect-your-tribe-squad-page/commit/7c2f90d5d4b6cf37da76fdbdd55cadcd74256102)
+
+Verder heb ik woensdag een select form gemaakt (die nog niet werkend is).
+
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/f3f0d3de-c3af-4cd6-8db7-011116e923ad">
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/66d17cfe-d184-4125-af55-1f8185987af6" width="270px">
 
 # Donderdag 15 januari
+[Commit 4](https://github.com/Hadil24A/connect-your-tribe-squad-page/commit/a3436e9bd06baf4b6dd2bd414ba8b0741f1f59cd)
+
+Ik heb afbeeldingen van alle squad members toegevoegd en in de ejs gelinkt.
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/7695c326-d757-493d-9920-76eec474814f">
+
+Ook heb ik de `ul` met gestyld. 
+
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/2ad958b7-0575-4681-ae1a-51a6ae6d007c" width="500px">
 
 # Vrijdag 16 Januari
