@@ -128,5 +128,5 @@ Ook heb ik de `ul` met gestyld.
 
 ## Ontwerpen
 ### Combinatie van onze ideeen
-<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/f2639570-8a51-4c3b-96f1-d8695f6f57e4"width="px">
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/f2639570-8a51-4c3b-96f1-d8695f6f57e4" width="500px">
 
