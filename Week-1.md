@@ -127,3 +127,6 @@ Ook heb ik de `ul` met gestyld.
 <img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/1f18306d-737b-4c26-8770-92c46efd20ff" width="500px">
 
 ## Ontwerpen
+### Combinatie van onze ideeen
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/f2639570-8a51-4c3b-96f1-d8695f6f57e4"width="px">
+
