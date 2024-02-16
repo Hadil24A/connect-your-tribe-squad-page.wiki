@@ -115,7 +115,7 @@ Ook heb ik de `ul` met gestyld.
 ## Analyseren
 
 ### Analyseer het werk van de teamleden:
-**Wat is er mooi, wat werkt er goed? **
+**Wat is er mooi, wat werkt er goed?**
 * Ronaldo: Searchbar, font. 
 * Misah: Design is erg mooi. Goed idee dat er een pop-up geopend wordt om meer informatie te zien.
 
