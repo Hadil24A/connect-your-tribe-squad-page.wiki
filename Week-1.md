@@ -120,8 +120,8 @@ Ook heb ik de `ul` met gestyld.
 * Misah: Design is erg mooi. Goed idee dat er een pop-up geopend wordt om meer informatie te zien.
 
 **Wat kan beter? Wat werkt niet zo goed?**
-* Ronaldo: Desktop versie maken.
-* Misah: Mobile versie maken.
+* Ronaldo: Desktop versie maken. (filteren / sorteren)
+* Misah: Mobile versie maken. (filteren / sorteren)
 * Hadil: Concreet idee bedenken. (filteren / sorteren)
 
 
