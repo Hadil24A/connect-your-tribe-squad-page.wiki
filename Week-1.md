@@ -124,5 +124,6 @@ Ook heb ik de `ul` met gestyld.
 * Misah: Mobile versie maken. (filteren / sorteren)
 * Hadil: Concreet idee bedenken. (filteren / sorteren)
 
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/1f18306d-737b-4c26-8770-92c46efd20ff" width="500px">
 
-**Schets een nieuw ontwerp**
+## Ontwerpen
