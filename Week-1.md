@@ -112,3 +112,17 @@ Ook heb ik de `ul` met gestyld.
 <img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/2ad958b7-0575-4681-ae1a-51a6ae6d007c" width="500px">
 
 # Vrijdag 16 Januari
+## Analyseren
+
+### Analyseer het werk van de teamleden:
+**Wat is er mooi, wat werkt er goed? **
+* Ronaldo: Searchbar, font. 
+* Misah: Design is erg mooi. Goed idee dat er een pop-up geopend wordt om meer informatie te zien.
+
+**Wat kan beter? Wat werkt niet zo goed?**
+* Ronaldo: Desktop versie maken.
+* Misah: Mobile versie maken.
+* Hadil: Concreet idee bedenken. (filteren / sorteren)
+
+
+**Schets een nieuw ontwerp**
