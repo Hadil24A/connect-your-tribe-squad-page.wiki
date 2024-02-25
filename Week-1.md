@@ -130,3 +130,10 @@ Ook heb ik de `ul` met gestyld.
 ### Combinatie van onze ideeen
 <img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/f2639570-8a51-4c3b-96f1-d8695f6f57e4" width="500px">
 
+Ik heb de ideeën in 1 schets uitgewerkt. 
+
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/1edb693a-6a27-4e85-b9dc-93b86b2b03d2" width="500px">
+
+Ook kregen we het idee om de thema te kunnen veranderen. Ik heb dat op figma laten zien.
+
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/b7e6c459-be13-4670-a512-81e40900a160" width="300px">
