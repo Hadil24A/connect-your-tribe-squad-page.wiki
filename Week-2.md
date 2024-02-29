@@ -33,3 +33,21 @@ We hebben een breakdown gemaakt met de data die we gaan POSTen en we hebben de r
 <img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/2f7aec22-cd3e-47c8-a806-a117f1bf16c2" width="300px"> 
 <img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/d945d9e6-2188-4178-8d9f-66ecad891c2e" width="300px"> 
 
+## Bouwen
+Ik heb de repository van Misah gecloned en mijn eigen branch aangemaakt. Mijn plan is om de mobile version te maken.
+
+# Dinsdag 27 februari
+## Bouwen en testen
+Ik ben begonnen met de background te verwijderen en het venster te gebruiken als het volledige scherm. 
+Verder ben ik de buttons gaan maken voor in de aside. Die moet te zien als je om de menu button klikt.
+
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/7eab4d0a-db94-47c4-9e91-173516a5314d" width="300px">
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/905bfa1e-8414-4f58-80a8-376dee6b38bf" width="300px">
+
+# Woensdag 28 februari
+## Bouwen en testen
+Ik ben begonnen aan het maken van een dialog. Donderdag wil ik het werkend krijgen.
+
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/4c62a840-0839-4f06-be3f-d510aa8ac9b0" width="500px">
+<img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/2692ae4b-42a1-4713-8841-08910becfe4d" width="300px">
+
