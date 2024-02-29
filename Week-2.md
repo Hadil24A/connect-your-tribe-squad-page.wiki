@@ -58,3 +58,7 @@ Ik liep tegen een aantal dingen aan bij het bouwen. Ik ben daarom weer gaan sche
 
 <img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/0fd4aded-52b3-4682-89cc-e0cafc6064ab" height="300px">
 
+# Donderdag 29 februari 
+## Ontwerpen 
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/0278df61-1e31-473b-809b-8d98f20c358b" width= "300px">
+
