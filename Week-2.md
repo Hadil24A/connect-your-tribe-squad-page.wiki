@@ -8,8 +8,8 @@
 `</ul>`
 
 `<form method="POST" action="/">`
-`                <label>`
-`Berichtje                    `
+`<label>`
+`Berichtje`
 `<textarea required name="bericht"></textarea>`
 `</label>`
 `<button type="submit">vertuur</button>`
