@@ -4,37 +4,24 @@
 **EJS, post a message:**
 
 `<ul>`
-
 `<% messagees.forEach( => { % >`
-
 `<li><%= message %>`
-
 `</ul>`
 
 `<form method="POST" action="/">`
-
 `<label>`
-
 `Berichtje`
-
 `<textarea required name="bericht"></textarea>`
-
 `</label>`
-
 `<button type="submit">vertuur</button>`
-
 `</form>`
 
 **Server.js, post a message:**
 
 `const messages = []`
-
 `response.render`
-
 `messages:messages`
-
 `POST`
-
 `messages.push(request.body.bericht)`
 
 ## Ontwerpen
