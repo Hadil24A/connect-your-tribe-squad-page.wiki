@@ -53,3 +53,8 @@ Ik ben begonnen aan het maken van een dialog. Donderdag wil ik het werkend krijg
 <img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/4c62a840-0839-4f06-be3f-d510aa8ac9b0" width="500px">
 <img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/2692ae4b-42a1-4713-8841-08910becfe4d" width="300px">
 
+## Ontwerpen
+Ik liep tegen een aantal dingen aan bij het bouwen. Ik ben daarom weer gaan schetsen, een simpele versie van een breakdownschets om me te helpen met het bouwen.
+
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/0fd4aded-52b3-4682-89cc-e0cafc6064ab" height="300px">
+
