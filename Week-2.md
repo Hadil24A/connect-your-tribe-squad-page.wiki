@@ -60,7 +60,24 @@ Ik liep tegen een aantal dingen aan bij het bouwen. Ik ben daarom weer gaan sche
 
 # Donderdag 29 februari 
 ## Ontwerpen 
-Ik kreeg het idee om een grid te gebruiken en heb een lay-out geschetst.
+Ik kreeg het idee om een grid te gebruiken voor de dialog en heb een lay-out geschetst.
 
 <img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/0278df61-1e31-473b-809b-8d98f20c358b" width= "300px">
+
+# Vijdag 1 maart
+## Kampvuursessie
+
+### Hoe ging de samenwerking?
+
+#### Wat ging goed?
+
+
+#### Wat kan beter?
+
+
+### Hebben we de doelen bereikt?
+
+
+# Wat zouden we volgende keer beter willen doen?
+
 
