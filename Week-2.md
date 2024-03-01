@@ -64,6 +64,8 @@ Ik kreeg het idee om een grid te gebruiken voor de dialog en heb een lay-out ges
 
 <img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/0278df61-1e31-473b-809b-8d98f20c358b" width= "300px">
 
+![image](https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/2f0d3715-227d-464d-9919-386bc1bb8b2f)
+
 # Vijdag 1 maart
 ## Kampvuursessie
 
