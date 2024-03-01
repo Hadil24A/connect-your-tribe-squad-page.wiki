@@ -46,7 +46,12 @@ Verder ben ik de buttons gaan maken voor in de aside. Die moet te zien als je om
 <img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/7eab4d0a-db94-47c4-9e91-173516a5314d" width="300px">
 <img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/905bfa1e-8414-4f58-80a8-376dee6b38bf" width="300px">
 
-# Woensdag 28 februari
+# Woensdag 28 februari'
+## Analyseren
+Samen met mijn team heb ik een taakverdeling gemaakt.
+
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/05d93d07-e23a-4ff5-bcfc-352d378fc22d" width= "300px">
+
 ## Bouwen en testen
 Ik ben begonnen aan het maken van een dialog. Donderdag wil ik het werkend krijgen.
 
