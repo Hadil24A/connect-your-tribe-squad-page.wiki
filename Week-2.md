@@ -68,10 +68,14 @@ Ik heb vervolgens de javascript aangepast.
 
 <img src= "https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/2f0d3715-227d-464d-9919-386bc1bb8b2f" width= "300px"> 
 
-# Vijdag 1 maart
-## Kampvuursessie
+# Vrijdag 1 maart
+## Reflectie methodisch handelen
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/97711705-f425-4ed7-89fa-a59170ef02cb" width= "500px">
+<img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/3cce4a82-b56b-4385-a93b-80c42c794435" width= "500px">
 
+## Kampvuursessie
 ### Hoe ging de samenwerking?
+
 
 #### Wat ging goed?
 
