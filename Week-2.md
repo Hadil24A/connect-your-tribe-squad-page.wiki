@@ -70,5 +70,7 @@ Ik heb vervolgens de javascript aangepast.
 
 # Vrijdag 1 maart
 ## Reflectie methodisch handelen
+Ik heb in een gedetailleerde roadmap mijn werkproces geschetst.
+
 <img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/97711705-f425-4ed7-89fa-a59170ef02cb" width= "500px">
 <img src="https://github.com/Hadil24A/connect-your-tribe-squad-page/assets/144008714/3cce4a82-b56b-4385-a93b-80c42c794435" width= "500px">
